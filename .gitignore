@@ -1,0 +1,10 @@
+# Секреты и данные заявок
+.env
+.env.*
+!.env.example
+dulber-telegram-config.php
+*.local
+*.log
+dulber-booking-*.json
+node_modules/
+.DS_Store
